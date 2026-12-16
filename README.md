@@ -22,7 +22,7 @@
   💼 Previously <b>Full-Stack Developer Intern @ Sponzo</b> (Apr – Oct 2026) — shipped 30+ screens, PayU payments, LiveKit/WebRTC audio calls and S3 uploads.<br>
   🤖 Currently focused on <b>AI engineering</b>: RAG pipelines, hallucination guards, evals and agents.<br>
   🤝 Open to <b>AI / full-stack internships</b> and collaborations.<br>
-  🌐 Portfolio: <a href="https://pruthvirajkachate.vercel.app/"><b>pruthvirajkachate.vercel.app</b></a>
+  🌐 Portfolio: <a href="https://pruthvirajk.com/"><b>pruthvirajk.com</b></a>
 </p>
 
    </td>
