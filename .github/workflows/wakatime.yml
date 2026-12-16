@@ -25,8 +25,3 @@ jobs:
           
           # ✅ Stats config
           STATS_RANGE: "last_30_days"  # <-- shows last month’s data
-          SHOW_TITLE: "true"
-          SHOW_TIME: "true"
-          SHOW_TOTAL: "true"
-          SHOW_LANGUAGES: "true"
-          LANG_COUNT: "10"              # Top 10 languages
